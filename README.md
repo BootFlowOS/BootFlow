@@ -13,31 +13,65 @@ A utility for processing and converting wireless survey data.
 ### Command Center
 A centralized interface for launching and managing selected tools.
 
+### Mission Brief
+A planner and workflow management utility.
+
+### POD
+A personal operations dashboard.
+
+### System Stats
+A system monitoring utility.
+
+### Weather
+A desktop weather utility.
+
 ### BootFlow Widgets
-A collection of supporting utilities for:
-- Network information
-- System monitoring
-- Weather information
-- Planner and workflow management
-- Temperature monitoring
+Supporting utilities for network information, system monitoring, weather, planning, and temperature monitoring.
 
 ## Platform
 
-- Linux
-- Ubuntu
+- Ubuntu Linux
 - Python 3
+- GTK 4
+- GNOME-compatible desktop environment
 
-## Project Status
+## Requirements
 
-Under development.
+The installation script installs the required Ubuntu packages using APT.
+
+An internet connection and administrator privileges are required during installation.
+
+## Installation
+
+Clone the repository:
+
+    git clone https://github.com/BootFlowOS/BootFlow.git
+
+Enter the project directory:
+
+    cd BootFlow
+
+Run the installer:
+
+    sudo bash install.sh
+
+## Uninstallation
+
+To restore the previous BootFlow files or remove files introduced by the installer:
+
+    sudo bash uninstall.sh
+
+The uninstaller leaves installed dependencies and personal application data in place.
 
 ## Security Notice
 
 Use network monitoring and security tools only on systems and networks you own or are explicitly authorized to assess.
 
-## Installation
+WatchTower firewall actions can affect network connectivity. Review actions carefully before using them.
 
-Installation instructions will be added after dependencies and packaging are documented.
+## Project Status
+
+Under development. Installation and removal scripts have passed initial syntax and static-analysis checks. Full functional testing is still pending.
 
 ## License
 
